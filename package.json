@@ -6,7 +6,7 @@
     "start": "node server.js"
   },
   "dependencies": {
-    "ws": "^8.18.0",
-    "@google/genai": "^0.1.2"
+    "ws": "latest",
+    "@google/genai": "latest"
   }
 }
